@@ -1,0 +1,8 @@
+# Bibliothèques utilisées par le plugin
+meshtastic==2.7.11
+paho-mqtt==2.2.0
+
+# PyScada (avec Django) s'installe à part, depuis GitHub,
+# dans le dossier parent du projet :
+#   git clone https://github.com/pyscada/PyScada.git
+#   pip install -e ./PyScada
